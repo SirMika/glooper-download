@@ -5,10 +5,10 @@ play. Layer more parts on top, name them, mix them, and save your jams.
 
 ## Download
 
-**[Download Glooper for Windows](https://github.com/SirMika/glooper-download/releases/latest/download/Glooper-Setup.exe)**
-(Windows 10 or 11, 64-bit)
+**[Download Glooper for Windows](https://github.com/SirMika/glooper-download/raw/main/Glooper-Setup.exe)**
+(version 1.0.3 · Windows 10 or 11, 64-bit)
 
-Older versions are on the [Releases page](https://github.com/SirMika/glooper-download/releases).
+Earlier versions are in the [versions](versions) folder.
 
 ## Install
 
